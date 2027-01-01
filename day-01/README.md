@@ -1,491 +1,200 @@
-# Day 1 | Fundamentals of DevOps
+# Day 1 — Fundamentals of DevOps
 
-Hello and welcome back to my channel.
+## What is DevOps?
 
-Today is day one of the DevOps Zero to Hero course, and we will start with the basics.
+DevOps is a **culture and practice** that improves an organization's ability to deliver applications.
 
-What we are going to learn today is what DevOps is, why DevOps has come into the picture, and how to introduce yourself for a DevOps engineer position, whether you are a fresher or experienced.
+The main goal is to **improve application delivery** by making the process faster while maintaining:
 
-We will also see some important questions that are usually asked in DevOps interviews.
+- **Automation**
+- **Quality**
+- **Monitoring**
+- **Testing**
 
-People might ask you:
+For example, if an organization takes 10 days to deliver a new version of an application, DevOps aims to reduce that time to days, hours, or even minutes — without sacrificing quality.
 
-What are your day-to-day activities as a DevOps engineer?
+So, a simple definition is:
 
-Can you walk us through your day as a DevOps engineer?
+> **DevOps is a process of improving application delivery by ensuring proper automation, maintaining quality, continuous monitoring, and continuous testing.**
 
-What do you usually do every day?
+The end goal is to reduce manual work and make the delivery process faster and more reliable.
 
-These are important questions to know before you start learning DevOps tools or learn how DevOps fits into a software development lifecycle.
+---
 
-These are also questions that usually come at the beginning of an interview, so always be confident and prepared with your answers.
+## DevOps Is More Than CI/CD
 
-So let's start one by one.
+DevOps is often associated with **CI/CD (Continuous Integration and Continuous Delivery)**.
 
-First, what is DevOps?
+CI/CD is important, but DevOps is not only about CI/CD.
 
-If you look at textbook definitions of DevOps, there are hundreds of definitions.
+To improve application delivery, we also need:
 
-Amazon has a definition for DevOps. Red Hat has a different definition.
+- **Automation** — reduce manual work.
+- **Quality** — make sure the application meets the required quality.
+- **Monitoring** — detect problems and understand what is happening.
+- **Testing** — verify that the application and automation work correctly.
 
-But in general, what is DevOps?
+Monitoring and **observability** are closely related concepts.
 
-If you ask me, DevOps is basically a culture.
+---
 
-DevOps is a practice or a culture that you adopt in your organization.
+## Why Do We Need DevOps?
 
-In general, you can say DevOps is a culture that you follow to increase your organization's ability to deliver applications.
+Before DevOps became common, delivering an application involved multiple teams and manual processes.
 
-That is the end goal of DevOps.
+A typical process looked like this:
 
-If you have to put it in one single line, you can say:
+**Developer → Code Repository → System Administrator → Server → Tester → Build & Release Engineer → Staging/Pre-Production → Production → Customer**
 
-**DevOps is a culture that improves an organization's ability to deliver applications.**
+Different people were responsible for different parts of the process.
 
-At the end of the day, what any organization does is deliver its applications.
+### System Administrator
 
-That delivery is the key factor.
+The system administrator created and managed the server where the application could run and be tested.
 
-Whether it is example.com, Amazon.com, or Flipkart.com, what is the end goal of any organization?
+Before cloud platforms such as AWS became common, organizations used technologies such as **VMware, OpenStack, and Xen** to create servers.
 
-The end goal is delivery.
+### Code Repository
 
-Let's say there is an organization called example.com.
+Developers worked on the application and stored the code in a central repository so that multiple developers could work with the same code.
 
-Let's say example.com is taking 10 days to deliver a new version of an application, from V1 to V2.
+Older environments commonly used systems such as **SVN** and **CVS**.
 
-Or let's consider PUBG.
+### Build and Release Engineer
 
-PUBG is one of the widely played games.
+The build and release engineer took the application and moved it through the different environments.
 
-Let's say there is an issue in PUBG, or they want to introduce a new feature in a new version.
+The application could move from testing to **staging/pre-production** and finally to **production**.
 
-If they are taking 10 days to introduce this version, everything else is done. Development is done, and everything else is complete from the development point of view.
+### Tester
 
-But if they have to hold their application for 10 days just to deliver it through testing, staging, and finally production, that's not a good practice.
+The tester verified the application before it moved to the next environment.
 
-Ideally, whenever there is a security issue or a bug in your software, you should be able to quickly launch a new version.
+---
 
-For example, you are using an Android mobile and suddenly there is a bug that allows a hacker to get into your mobile phone.
+## The Problem With the Old Process
 
-What would Android do?
+The main problem was that **many people and teams were involved**, and much of the work was manual.
 
-They would quickly launch a new version and ask everybody to upgrade to that version.
+Because of this:
 
-If you have enabled auto-upgrade, your Android would be upgraded automatically.
+- Communication took time.
+- Manual work slowed down delivery.
+- Moving an application from development to production could take days or weeks.
+- Different teams had to coordinate with each other.
 
-This process should take hours if possible. If it happens within one or two days, that is also good.
+For example, if an application took 10 days to reach production, the organization wanted to reduce that time while still maintaining quality.
 
-Instead of taking 10 days, if you can deliver your new version in one or two days, a couple of hours, or even minutes, that is DevOps.
+This need to improve and automate the delivery process contributed to the evolution of **DevOps**.
 
-DevOps is a process of increasing your ability to deliver applications.
+---
 
-But is it only about delivery?
+## DevOps as a Culture
 
-No.
+DevOps is called a **culture** because it is not only about using specific tools.
 
-Most of the time, people compare DevOps with CI/CD.
+A DevOps engineer and organization need to be willing to **adapt to better tools and processes** when they improve efficiency.
 
-If you are new to DevOps and don't know what CI/CD is, that's totally fine.
+For example, if a new tool can improve the organization's delivery process, the team should be willing to adopt it.
 
-People often look at DevOps as CI/CD, which means Continuous Integration and Continuous Delivery.
+The focus is on continuously improving the way software is delivered.
 
-But DevOps is about more than delivery.
+---
 
-We talked about improving delivery.
+## Four Important Areas of DevOps
 
-But how can you improve delivery?
+The important areas discussed in this lesson are:
 
-Let's forget DevOps for a moment.
+### 1. Automation
 
-Let's say there is a company manufacturing chips, or a company manufacturing biscuits.
+Reduce manual work and automate repetitive processes.
 
-If they want to improve their delivery, what do they have to do?
+### 2. Quality
 
-They have to include automation.
+Faster delivery is not useful if the application quality is poor.
 
-DevOps is also about automation.
+### 3. Monitoring
 
-Let's say they have automated the process.
+Continuously monitor the application and infrastructure so that problems can be detected and reported.
 
-The chips are now being manufactured in one single day.
+### 4. Testing
 
-They reduced manual labor and brought in new machinery that can produce the chips in one day.
+Continuously test the application to make sure changes work correctly and quality is maintained.
 
-But is that enough?
+Together, these help an organization **deliver applications faster and more efficiently without sacrificing quality**.
 
-Is it perfect for the customers?
+---
 
-No.
+## How to Introduce Yourself as a DevOps Engineer
 
-Customers would also look at the quality.
+In a DevOps interview, your introduction should explain:
 
-If you are manufacturing chips in one day, that's fine.
+1. **Your current DevOps experience**
+2. **Your previous background**
+3. **Your current roles and responsibilities**
+4. **The tools and technologies you work with, when relevant**
 
-But as an end user, I would also look at the quality.
+If you have previous experience as a:
 
-As a manufacturer, you would be looking at automation.
+- System Administrator
+- Build and Release Engineer
+- Server Administrator
+- Developer
+- Automation Engineer
 
-As a customer, you would be looking at quality.
+mention that experience because it helps explain how you moved into DevOps.
 
-DevOps is also about monitoring.
+If you are a fresher, you can explain that you started learning DevOps and are interested in building your career in this field.
 
-What is monitoring?
+### Be Honest About Your Experience
 
-Let's take the same example.
+Do not falsely claim years of DevOps experience.
 
-You are providing the chips, you have automated the process, and you have maintained the quality.
+Your previous experience and current DevOps experience should be explained honestly so the interviewer can understand your background.
 
-But how would you ensure that the quality is maintained?
+---
 
-You have to build monitoring.
+## DevOps Roles and Responsibilities
 
-Whenever there is an issue with the quality or an issue with automation, somebody has to report it back to you.
+A DevOps engineer can be responsible for areas such as:
 
-That is monitoring.
+- Automation
+- Application quality
+- Continuous monitoring
+- Continuous testing
+- Improving the application delivery process
 
-Finally, there is one more important aspect.
+The exact responsibilities depend on the organization.
 
-You have quality.
+---
 
-You have automation.
+## Common DevOps Tools
 
-You have monitoring.
+Tools can be mentioned when the interviewer asks about your technology stack.
 
-The other important aspect is testing.
+Examples discussed in the lesson include:
 
-Testing is also one of the important aspects.
+- **GitHub Actions** — CI/CD
+- **Kubernetes** — container orchestration and application deployment
+- **Ansible** — configuration management
+- **Terraform** — infrastructure automation
 
-Without testing, you cannot ensure quality or ensure that your automation is working correctly.
+The tools are important, but understanding **why DevOps is needed and what problem it solves** is more important than simply memorizing tool names.
 
-Now let's take the definition again.
+---
 
-Previously, we called DevOps a process of continuously delivering in a quick manner.
+## Key Takeaways
 
-But after understanding all of these things, we can say:
+- DevOps is a **culture and practice**, not just a collection of tools.
+- The main goal is to **improve application delivery**.
+- DevOps reduces manual work through **automation**.
+- Faster delivery must still maintain **quality**.
+- **Monitoring** helps detect problems and understand system behavior.
+- **Testing** helps ensure applications and automation work correctly.
+- DevOps evolved because traditional software delivery involved many teams and manual processes.
+- A DevOps engineer should continuously look for ways to **improve efficiency and delivery**.
+- In interviews, explain your **current experience, previous background, responsibilities, and relevant tools** honestly.
 
-**DevOps is a process of improving delivery by making delivery quicker while ensuring proper automation, quality, monitoring, and continuous testing.**
+### Simple Definition to Remember
 
-This is the definition of DevOps.
-
-For anybody who is just starting to understand DevOps, I would say:
-
-**DevOps is a process of improving application delivery by ensuring that proper automation is in place, quality is maintained, continuous monitoring is in place, and continuous testing is performed.**
-
-Monitoring is a very important aspect.
-
-People also call it observability.
-
-Monitoring and observability are closely related. Whenever we talk about monitoring, we will also talk about observability.
-
-And finally, there is continuous testing.
-
-This is DevOps.
-
-This is a good definition of DevOps.
-
-If somebody asks me in an interview, "What is DevOps?"
-
-I would say:
-
-"DevOps is a process of improving application delivery by ensuring proper automation, maintaining code or application quality, and ensuring continuous monitoring and continuous testing."
-
-Now, what will you achieve with all of these things?
-
-At the end of the day, your goal as a DevOps engineer should be to reduce manual processes during application delivery.
-
-You have to speed up the process.
-
-Let's say your application is being delivered and you are hired as a DevOps engineer.
-
-Example.com is hiring a DevOps engineer.
-
-What would the CEO or team manager expect from you?
-
-If their application takes two weeks to deliver, the expectation from a DevOps engineer would be to reduce those two weeks to one week, while ensuring that all of these things are in place.
-
-This is the basic definition.
-
-I don't want to complicate the definition by including terms like cloud-native or other concepts that we will learn later.
-
-As we progress, we will talk about cloud-native, serverless, shift left, and other concepts.
-
-But for today, just understand these things.
-
-That is more than enough for a beginner.
-
-Now this is about what DevOps is.
-
-If you understand what DevOps is and how to answer it in an interview, the next important thing is to understand **why DevOps**.
-
-If your interviewer is looking to hire a good candidate, they may ask:
-
-**Why DevOps?**
-
-Why should I hire you?
-
-Why should I hire a DevOps engineer?
-
-Let's try to understand this in a very simple way.
-
-Let's assume there is a developer.
-
-The developer is writing code for an application.
-
-Once the developer writes the code, what is the end goal?
-
-It can be an application, a static website, or a web application.
-
-The end goal for the company is the customer.
-
-There has to be a customer who uses the application.
-
-So the developer writes the code and the customer receives the application.
-
-But what happens in between?
-
-Let's go back around 10 years, when DevOps engineers and the DevOps process were not there.
-
-Once the developer wrote the code, he had to check in the application code somewhere.
-
-There would not be only one developer.
-
-There would be multiple developers, so they needed a place to share their code.
-
-They would put the code in a central location.
-
-After that, there was no DevOps engineer.
-
-There was someone called a system administrator, or a build and release engineer.
-
-The system administrator would create a server.
-
-The application created by the developer would then be deployed on that server.
-
-The next process would involve somebody called a tester.
-
-The tester would test the application on the server created by the system administrator.
-
-Then there was another position called a build and release engineer.
-
-Once the tester tested the application on the server, the build and release engineer would promote the application to the next level.
-
-That level could be production, or it could be pre-production, which is also called a staging environment.
-
-Once the application was tested properly in pre-production, the build and release engineer would move it forward to the customer on the production server.
-
-These were the different processes that were involved.
-
-Let me simplify the different terms.
-
-One is the **system administrator**.
-
-Another is the **build and release engineer**.
-
-There were also people called **server administrators**.
-
-Before DevOps, for one simple process, the end goal was to deliver an application from the developer's laptop to the customer.
-
-There were different roles involved.
-
-The system administrator was responsible for creating the server.
-
-Why was a server required?
-
-Because you cannot simply test an application on your personal laptop.
-
-In an organization, you might say, "My application is working perfectly on my laptop."
-
-Nobody is going to trust that.
-
-At the end of the day, you have to test it on a server.
-
-The system administrator would create the server.
-
-It could be any platform.
-
-Before cloud platforms like AWS became common, people used platforms such as VMware or OpenStack.
-
-They also used other hypervisors, such as Xen, to create servers on their bare-metal infrastructure.
-
-So the system administrator created a server.
-
-Then somebody had to install the application on that server.
-
-The developer created the application locally and checked the code into SVN, CVS, or another version-control system.
-
-This was a centralized code repository because everybody needed access to the code.
-
-The developer pushed the code to the repository.
-
-Then the build and release engineer came into the picture.
-
-What did he do?
-
-He deployed the application onto the server.
-
-To deploy the application onto the server, there had to be an application server on that server.
-
-The application server is what holds the application on the server.
-
-The server administrator used to create this application server.
-
-So because multiple people were involved, there were different roles.
-
-In a real-world scenario, there were other roles as well.
-
-But even if we take these three roles, delivering an application from a developer's laptop to a production server involved:
-
-- system administrators
-- build and release engineers
-- server administrators
-
-The entire process could take, for example, 10 days.
-
-The world of DevOps emerged and evolved because of this reason.
-
-Multiple people were involved, and all of these activities required manual effort.
-
-Whenever there is manual effort, the process becomes slow.
-
-So, to automate this entire process, the world of DevOps emerged.
-
-System administrators, build and release engineers, and server administrators were working closely together to deliver an application from the developer's laptop to production, which is ultimately used by the customer.
-
-Because everything was manual and different teams were collaborating, the process took more time.
-
-For example, it could take 10 days, one month, two months, or five days.
-
-The entire communication and system were not effective.
-
-So to improve this process, everyone moved toward a new concept called DevOps.
-
-Why did DevOps evolve?
-
-DevOps evolved to **improve the process of delivery**.
-
-That is what we discussed earlier.
-
-DevOps is a culture.
-
-Why is it a culture?
-
-Previously, there were multiple teams.
-
-Now, instead of working as completely separate teams, DevOps brings people together around a common way of working.
-
-As a DevOps engineer, tomorrow there might be a new tool that improves your efficiency.
-
-You have to adapt to it.
-
-You might have to change your process if that improves efficiency.
-
-For example, your CTO might say:
-
-"We are using this tool, but if you introduce another tool, our efficiency will improve."
-
-As a DevOps engineer, you need to have the mindset to adapt to the new tool.
-
-That is why DevOps is a culture that you build in your organization.
-
-DevOps is a culture that improves the delivery process by adopting automation, ensuring quality in the application, continuously monitoring the system, and continuously testing the application.
-
-By involving all of these things, you improve the efficiency of your organization.
-
-That is the role of a DevOps engineer.
-
-Now you understand what DevOps is and why DevOps is needed.
-
-The next thing is how to introduce yourself as a DevOps engineer.
-
-I have seen many people fail here.
-
-When I ask people, "Tell me about yourself," or "What are your day-to-day activities?" people sometimes do not explain everything.
-
-Sometimes people think they should explain themselves in only one or two minutes.
-
-There is nothing like that.
-
-If you have something unique or feel that you need more time, you can take your time.
-
-If you want to explain what you are doing or what you do on a day-to-day basis, that's fine.
-
-To introduce yourself, you can simply say:
-
-"I am working as a DevOps engineer."
-
-Then explain how many years of experience you have.
-
-For example:
-
-"I am a DevOps engineer. I have overall five to six years of experience and four to five years of experience in DevOps."
-
-Before that, you might have been working as a system administrator, a build and release engineer, or a server administrator.
-
-It is up to you.
-
-You might also be coming from another background.
-
-You might be a Java developer, Python developer, or automation engineer.
-
-You can mention that as well.
-
-Always try to include your previous experience.
-
-If you are a fresher, you don't have to worry about these things.
-
-You can simply say:
-
-"I just started working as a DevOps engineer. I was passionate about learning DevOps."
-
-But if you are an experienced software engineer or have previous experience, always mention your current DevOps experience and what you were doing previously.
-
-That is important because the interviewer needs to understand the background you are coming from.
-
-For example, if you are a system administrator switching your career to DevOps, an interviewer can understand that you already have experience with servers and server administration.
-
-If the organization is using AWS, your previous experience may be useful for administering AWS servers, automation, or migrating existing physical infrastructure to cloud infrastructure.
-
-So whenever you explain your experience, if you have experience in something before DevOps, mention it.
-
-And don't lie by saying that you have 10 years of DevOps experience when that is not true.
-
-Nobody is going to believe that.
-
-Once you explain your current experience and your previous background, explain your roles and responsibilities.
-
-For example:
-
-"In my current organization, I take care of automation."
-
-"I ensure that quality is maintained for the applications."
-
-"I ensure that continuous monitoring is set up."
-
-"And I have automated the testing process into the DevOps lifecycle."
-
-This is how you can introduce yourself.
-
-If the interviewer asks about tools and technologies, you can also explain them.
-
-For example, you can say that you are using GitHub Actions for CI/CD, Kubernetes for deployment and container orchestration, Ansible for configuration management, or Terraform for infrastructure automation.
-
-You can explain the tools you actually work with.
-
-But for a beginner, you don't need to complicate your introduction with all of these tools.
-
-For today, you can simply explain:
-
-- your current experience in DevOps
-- the background you are coming from
-- your roles and responsibilities
-- automation
-- quality
-- monitoring
-- testing
-
-These are the four important pillars we discussed:
-
-**Automation, Quality, Monitoring, and Testing.**
-
-That is how you can introduce yourself for a DevOps job role.
+> **DevOps improves application delivery through automation, quality, continuous monitoring, and continuous testing.**
