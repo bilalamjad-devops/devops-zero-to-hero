@@ -1,5 +1,3 @@
-Absolutely. Here is the **Day 2 README**, following the exact format we established for Day 1: AV's chapter/topic flow, with the **crux of his teaching**, not the full transcript. 
-
 # Day 2 — Improve SDLC with DevOps
 
 ## Introduction to SDLC
@@ -203,5 +201,3 @@ The DevOps Engineer works to **automate these phases, reduce manual intervention
 - Automation reduces manual intervention and improves efficiency.
 - A DevOps Engineer should choose tools based on the organization's needs, not simply because they are popular.
 - SDLC can follow models such as **Waterfall, Iterative, and Agile**.
-
-This is the **Day 2 crux** — detailed enough to actually learn from, but nowhere near the size of the original 10-page transcript. Day-2 \_ Improve SDLC with DevOps \_ Free DevOps Course \_ 45 days \_ #devopscourse #learning.pdf
