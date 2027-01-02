@@ -2,6 +2,22 @@
 
 ## Introduction to DevOps Day 2
 
+## Introduction to DevOps Day 2
+
+In this lesson, we learn about the **Software Development Life Cycle (SDLC)** and how DevOps helps improve the software delivery process.
+
+The goal is to understand how software moves from **planning and design to building, testing, and deployment**, and where DevOps fits into this process.
+
+In this lesson, we learn:
+
+- What SDLC is
+- The main phases of SDLC
+- How an e-commerce example follows the SDLC process
+- What happens during planning and design
+- How building, testing, and deployment work
+- How DevOps improves these phases through automation
+- The main SDLC points to remember for interviews
+
 **SDLC (Software Development Life Cycle)** is a standard process followed by the software industry to design, develop, and test software.
 
 Understanding SDLC is important for everyone working in software or IT, including:
