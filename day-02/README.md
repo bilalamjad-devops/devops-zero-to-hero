@@ -2,8 +2,6 @@
 
 ## Introduction to DevOps Day 2
 
-## Introduction to DevOps Day 2
-
 In this lesson, we learn about the **Software Development Life Cycle (SDLC)** and how DevOps helps improve the software delivery process.
 
 The goal is to understand how software moves from **planning and design to building, testing, and deployment**, and where DevOps fits into this process.
