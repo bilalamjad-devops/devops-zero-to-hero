@@ -31,7 +31,7 @@ The process is repeated when an organization wants to introduce a new feature or
 
 ## E-commerce Example
 
-To understand SDLC practically, AV uses an example of an e-commerce website called **example.com**.
+To understand SDLC practically, let's uses an example of an e-commerce website called **example.com**.
 
 Imagine the organization wants to introduce a new **kids clothing catalog**.
 
